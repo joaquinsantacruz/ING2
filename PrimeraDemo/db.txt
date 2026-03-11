@@ -1,0 +1,11 @@
+	    	      Admin:	daniel@gmail.com 	123456
+		   Empleado: 	emple1@gmail.com 	123456
+	    Usuario a crear: 	grupo34@gmail.com 	123456
+		    Usuario: 	manu123@gmail.com
+	  Usuario bloqueado: 	manu123@gmail.com
+  Usuario sin embarcaciones:	grupo34@gmail.com 	123456
+Usuario con 3 embarcaciones: 	m@gmail.com		123456
+Usuario con 2 publicaciones: 	m@gmail.com		123456
+	   Usuario sin nada:	vacio34@gmail.com	123456
+
+La embarcacion de m@gmail.com es GRU-035
